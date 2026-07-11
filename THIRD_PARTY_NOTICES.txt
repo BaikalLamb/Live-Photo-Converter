@@ -1,0 +1,23 @@
+Third-party software notices
+============================
+
+FFmpeg
+------
+This application bundles an FFmpeg 7.1 essentials build from gyan.dev.
+FFmpeg source: https://ffmpeg.org/download.html
+Build provider: https://www.gyan.dev/ffmpeg/builds/
+
+The bundled build reports GPL version 3 configuration and includes libx264.
+FFmpeg and its libraries are licensed by their respective authors. The GNU
+General Public License version 3 is included as COPYING.GPLv3.txt.
+
+This notice does not change the license of the application source code.
+
+Pillow
+------
+This application bundles Pillow 10.3.0 for animated preview playback and EXIF
+metadata writing.
+Project: https://python-pillow.org/
+
+Pillow is distributed under the HPND License. Its license text is included as
+LICENSE.Pillow.txt.
